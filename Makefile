@@ -12,7 +12,7 @@ build: ## Build the dtrack binary into ./dtrack
 
 install: build
 	chmod +x dtrack
-	sudo cp dtrack /usr/local/bin/dtrack
+	sudo cp dtrack ~/.local/bin/dtrack
 
 
 test: ## Run the test suite

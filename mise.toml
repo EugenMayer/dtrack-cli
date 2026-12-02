@@ -1,0 +1,14 @@
+[tools]
+go = "1.27"
+
+[tasks.build]
+description = "Build dist/dwsbx"
+run = "make build"
+
+[tasks.install]
+description = "Build and install dwsbx into ~/.local/bin"
+run = "make install"
+
+[tasks.tests]
+description = "Run gofmt, vet and the tests"
+run = "make tests"
